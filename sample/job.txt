@@ -1,0 +1,12 @@
+Junior Data Scientist
+
+We are looking for a junior data scientist to join our analytics team.
+
+Requirements:
+- Strong Python and SQL
+- Experience with pandas, scikit-learn and building ML models
+- Experience building dashboards or data apps (Streamlit, Power BI or Tableau)
+- Familiarity with Docker and cloud platforms such as AWS
+- Good communication skills and ability to present findings
+
+Nice to have: experience with LLMs, NLP or retrieval systems.

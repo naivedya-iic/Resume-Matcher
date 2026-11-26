@@ -1,0 +1,19 @@
+Aarav Sharma
+New Delhi | aarav@example.com
+
+EDUCATION
+B.Sc. (Hons.) Computer Science, University of Delhi
+M.Sc. Informatics (in progress)
+
+SKILLS
+Python, SQL, Pandas, NumPy, scikit-learn, Git, Linux, Streamlit
+
+PROJECTS
+- Built a document chat tool in Python using a local LLM and retrieval over PDFs
+- Made a dashboard that shows sales data with charts
+- Worked on a student attendance system with Flask and SQLite
+
+EXPERIENCE
+Teaching assistant, Data Structures lab
+- Helped students with assignments and debugging
+- Graded weekly lab submissions for 60 students
